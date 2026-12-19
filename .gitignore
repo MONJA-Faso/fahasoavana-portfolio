@@ -27,3 +27,4 @@ dist-ssr
 # Local PowerShell cache
 Microsoft/
 .tmp-cv-chrome/
+dist-server

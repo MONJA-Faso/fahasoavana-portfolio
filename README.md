@@ -1,37 +1,40 @@
-# Portfolio — Fahasoavana MONJA
+# Portfolio de Fahasoavana MONJA
 
-Portfolio React, TypeScript et Vite. Direction visuelle : typographie sobre, navigation translucide, cartes arrondies et palette sobre et petit drapeau malagasy dans la signature.
+Site : https://fahasoavana-portfolio.vercel.app
 
-## Développement
+React, TypeScript et Vite. La page est **pré-rendue au build** : le HTML livré contient déjà tout le texte, que Google lit sans exécuter de JavaScript.
 
-- `npm ci`
-- `npm run dev`
-- `npm run typecheck`
-- `npm run build`
+## Modifier le contenu
+
+Tous les textes (identité, expériences, projets, compétences, formation) sont dans `src/data/content.ts`.
+Le CV téléchargeable est `public/cv_fahasoavana.pdf` (copie du CV A, généré dans le dossier de recherche d'emploi).
+Après une modification de date importante, mettre à jour `lastmod` dans `public/sitemap.xml` et `dateModified` dans `index.html`.
+
+## Commandes
+
+- `npm ci` : installer les dépendances
+- `npm run dev` : serveur local
+- `npm run build` : compilation + pré-rendu dans `dist/`
 - `npm run lint`
 
-## Contenu
+## Référencement (SEO)
 
-Le parcours et les formations sont dans `src/data/experience.ts`. TELOS chez CAH est présenté comme une expérience en cours depuis 2026, avec des missions de conception et d’analyse métier. Les projets et les domaines d’expertise sont dans `src/App.tsx`.
+- Titre, description, URL canonique et balises Open Graph / Twitter dans `index.html`
+- Données structurées schema.org `ProfilePage` + `Person` (nom, poste, ville, école, LinkedIn, GitHub)
+- `public/robots.txt`, `public/sitemap.xml`, image de partage `public/og-image.png` (1200 x 630)
 
-Le mode sombre suit la préférence système lors de la première visite, puis conserve le choix local. Le site respecte la réduction des animations.
+Google Search Console (positions dans Google, requêtes tapées, pages indexées) :
+1. https://search.google.com/search-console > Ajouter une propriété > « Préfixe de l'URL » : `https://fahasoavana-portfolio.vercel.app/`
+2. Méthode « Balise HTML » : copier le code dans la balise `google-site-verification` de `index.html` (la décommenter), publier, puis cliquer sur « Valider »
+3. Menu « Sitemaps » : envoyer `sitemap.xml`
+4. « Inspection de l'URL » > « Demander une indexation »
 
-## Contact
+## Statistiques
 
-Créer un fichier `.env.local` à partir de `.env.example` pour activer EmailJS. Les identifiants VITE sont des identifiants publics intégrés au navigateur ; ne pas y placer de secrets serveur. Sans configuration, la section propose un contact direct par email et WhatsApp.
+Google Analytics 4, propriété `G-LG3JVD6XPJ` (https://analytics.google.com).
+Événements suivis (Rapports > Engagement > Événements), avec le paramètre `location` (header, hero, contact, footer…) :
+`download_cv`, `cta_contact`, `click_email`, `click_phone`, `click_whatsapp`, `click_linkedin`, `click_github`, `click_project_code`, `click_project_demo`, `contact_form_sent`.
 
-Le formulaire désactive l’envoi pendant la requête et affiche son résultat. La livraison réelle nécessite une configuration EmailJS valide.
+## Formulaire de contact
 
-## Point de restauration
-
-- Branche de refonte : `feat/malagasy-portfolio-redesign`
-- Tag avant refonte : `restore/portfolio-before-redesign-2026-10-10`
-- Commit d’origine : `de1e084`
-
-Pour consulter la version originale sans modifier la branche de refonte :
-
-```sh
-git worktree add ../portfolio-original restore/portfolio-before-redesign-2026-10-10
-```
-
-La refonte reste locale sur sa branche ; aucune publication n’est effectuée.
+Créer `.env.local` à partir de `.env.example` pour activer EmailJS (identifiants publics, pas de secret serveur). Sans configuration, la section propose l'email, le téléphone et WhatsApp.

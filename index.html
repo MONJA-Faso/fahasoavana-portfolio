@@ -2,28 +2,83 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Fahasoavana MONJA — DevSecOps & MLOps</title>
-    <meta name="description" content="Fahasoavana MONJA : DevSecOps, MLOps et développement logiciel. Découvrez mon parcours, mes projets et mes compétences en infrastructures, automatisation, sécurité et IA." />
-    <meta property="og:title" content="Fahasoavana MONJA — DevSecOps & MLOps" />
-    <meta property="og:description" content="Découvrez mon parcours, mes projets et mes compétences en développement logiciel, infrastructures et IA." />
-    <meta property="og:type" content="website" />
+    <title>Fahasoavana MONJA | Ingénieur IA, DevSecOps & MLOps à Madagascar</title>
+    <meta name="description" content="Fahasoavana MONJA, ingénieur IA (Master 2) à Toamasina, Madagascar : agents LLM, DevSecOps et MLOps, développement Python et ERP (Odoo). CDI, freelance, sur site ou à distance." />
+    <meta name="author" content="Fahasoavana MONJA" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://fahasoavana-portfolio.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#2f5d3a" />
+
+    <!-- Google Search Console : coller ici la balise de validation fournie par Google -->
+    <!-- <meta name="google-site-verification" content="CODE_A_COLLER" /> -->
+
+    <meta property="og:type" content="profile" />
     <meta property="og:locale" content="fr_FR" />
-    <meta name="theme-color" content="#465b37" />
+    <meta property="og:site_name" content="Fahasoavana MONJA" />
+    <meta property="og:title" content="Fahasoavana MONJA | Ingénieur IA, DevSecOps & MLOps" />
+    <meta property="og:description" content="Agents LLM, DevSecOps et MLOps, développement Python et ERP. Basé à Toamasina, Madagascar, disponible sur site ou à distance." />
+    <meta property="og:url" content="https://fahasoavana-portfolio.vercel.app/" />
+    <meta property="og:image" content="https://fahasoavana-portfolio.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Fahasoavana MONJA, ingénieur IA, DevSecOps et MLOps" />
+    <meta property="profile:first_name" content="Fahasoavana" />
+    <meta property="profile:last_name" content="MONJA" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Fahasoavana MONJA | Ingénieur IA, DevSecOps & MLOps" />
+    <meta name="twitter:description" content="Agents LLM, DevSecOps et MLOps, développement Python et ERP. Toamasina, Madagascar." />
+    <meta name="twitter:image" content="https://fahasoavana-portfolio.vercel.app/og-image.png" />
 
+    <link rel="preload" as="image" href="/img/profil-2.webp" type="image/webp" />
 
-    <!-- Google tag (gtag.js) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://fahasoavana-portfolio.vercel.app/",
+      "inLanguage": "fr",
+      "dateModified": "2026-12-19",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Fahasoavana MONJA",
+        "alternateName": "Rabefinoana Fahasoavana MONJA",
+        "jobTitle": "Ingénieur IA, DevSecOps & MLOps",
+        "description": "Ingénieur en intelligence artificielle : agents LLM, DevSecOps et MLOps, développement Python et ERP.",
+        "url": "https://fahasoavana-portfolio.vercel.app/",
+        "image": "https://fahasoavana-portfolio.vercel.app/img/profil-2.webp",
+        "address": { "@type": "PostalAddress", "addressLocality": "Toamasina", "addressCountry": "MG" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "École Nationale d'Informatique (ENI), Fianarantsoa" },
+        "knowsLanguage": ["mg", "fr", "en"],
+        "knowsAbout": ["Intelligence artificielle", "Agents LLM", "LangChain", "LangGraph", "RAG", "MLOps", "DevSecOps", "Kubernetes", "Terraform", "Ansible", "Python", "FastAPI", "React", "Odoo", "ERPNext"],
+        "sameAs": [
+          "https://www.linkedin.com/in/rabefinoana-fahasoavana-monja-9785912a8/",
+          "https://github.com/MONJA-Faso"
+        ]
+      }
+    }
+    </script>
+
+    <!-- Thème clair / sombre appliqué avant l'affichage (évite le flash) -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('theme');
+          if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = t;
+        } catch (e) { document.documentElement.dataset.theme = 'light'; }
+      })();
+    </script>
+
+    <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-LG3JVD6XPJ"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-LG3JVD6XPJ');
     </script>
-
-
   </head>
   <body>
     <div id="root"></div>

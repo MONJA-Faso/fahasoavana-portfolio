@@ -7,7 +7,7 @@ export const identity = {
   title: 'Ingénieur IA, DevSecOps & MLOps',
   location: 'Toamasina, Madagascar',
   timezone: 'UTC+3',
-  email: 'fahasoavanamonja891@gmail.com',
+  email: 'fahasoavanamonja01@gmail.com',
   phone: '+261 34 70 993 70',
   phoneHref: 'tel:+261347099370',
   whatsapp: 'https://wa.me/261347099370',
